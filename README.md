@@ -122,7 +122,8 @@ This repository contains free resources and a roadmap to learn Machine Learning 
 - [Keras](https://keras.io/getting_started/)
 - [Perplexity](https://www.perplexity.ai/)
 - [CursorAI](https://www.cursor.com/)
-- [Whisper](https://github.com/openai/whisper) 
+- [Whisper](https://github.com/openai/whisper)
+- [TapPrompts](https://www.tapprompts.com/) - Structured AI prompt engineering workspace with reusable variable templates across 8 languages 
 
 ## AI/ML Research Blogs
 - [OpenAI Blog](https://openai.com/news/)
