@@ -122,7 +122,8 @@ This repository contains free resources and a roadmap to learn Machine Learning 
 - [Keras](https://keras.io/getting_started/)
 - [Perplexity](https://www.perplexity.ai/)
 - [CursorAI](https://www.cursor.com/)
-- [Whisper](https://github.com/openai/whisper) 
+- [Whisper](https://github.com/openai/whisper)
+- [AI Tool Roster](https://www.aitoolroster.com/) - Curated AI developer and productivity tools directory with structured filtering by pricing and free tiers 
 
 ## AI/ML Research Blogs
 - [OpenAI Blog](https://openai.com/news/)
