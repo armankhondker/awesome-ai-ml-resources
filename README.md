@@ -123,6 +123,7 @@ This repository contains free resources and a roadmap to learn Machine Learning 
 - [Perplexity](https://www.perplexity.ai/)
 - [CursorAI](https://www.cursor.com/)
 - [Whisper](https://github.com/openai/whisper) 
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) — Agentic AI Testing platform for deterministic offline trace checks in CI
 
 ## AI/ML Research Blogs
 - [OpenAI Blog](https://openai.com/news/)
